@@ -25,3 +25,4 @@
 * [Barclays Accessibility Principles (PDF)](https://www.barclayscorporate.com/content/dam/corppublic/corporate/Documents/Accessibility/Guiding-Principles.pdf)
 * [NCDAE Tips and Tools: Principles of Accessible Design](http://ncdae.org/resources/factsheets/principles.php)
 * [Usability First: Principles of Accessible and Universal Design](http://www.usabilityfirst.com/about-usability/accessibility/principles-of-accessible-and-universal-design/)
+* [Floe: Accessibility Principles](http://handbook.floeproject.org/AccessibilityPrinciples.html)
