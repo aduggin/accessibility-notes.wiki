@@ -14,4 +14,6 @@
 * Pick the most accessible format (HTML over PDF where possible)
 * Make sure it works with all input devices (mouse, keyboard, touch, voice input)
 * Make sure it works in a range of assistive technologies (screen reader, screen magnifier, speech recoginition, literacy software and custom settings in a browser)
+* Provide alternative formats
+* Ensure people have a choice of communication channels
 * Watch people with a range of abilities use it
