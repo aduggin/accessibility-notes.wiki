@@ -3,6 +3,8 @@
 * Make it consistent and intuitive
 * Use Plain English - clear, simple and easy to understand
 * Break text into chunks - using headings, short paragraphs and links
+* Make text legible
+* Allow people to customise how it looks
 * Don't communicate by colour alone
 * Ensure all visual media has a text alternative that communicates the same information
 * Provide captions and text transcripts for video
