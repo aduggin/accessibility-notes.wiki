@@ -1,4 +1,4 @@
-* Accessibility Principles
+* [[Accessibility Principles|accessibility-principles]]
 
 ## Best practice by role
 * Accessible Content
