@@ -18,3 +18,7 @@
 * Ensure people have a choice of communication channels (Phone, text, BSL)
 * Confirm that it meets accessibility best practice (WCAG 2.0 AA)
 * Watch people with a range of abilities use it
+
+## Related resources
+* [WAI Accessibility Principles: How People with Disabilities Use the Web](https://www.w3.org/WAI/intro/people-use-web/principles)
+* [WebAIM Quick Reference: Quick Reference](http://webaim.org/resources/quickref/)
