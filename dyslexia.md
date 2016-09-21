@@ -1,3 +1,6 @@
+## About
+
+Dyslexia is a hidden disability thought to affect around 10% of the population, 4% severely.
 
 ## Designing for users with 
 ### Do
@@ -21,6 +24,8 @@ Source: [Home Office Digital: Design for people with dyslexia (PDF)](https://git
 * [Designing to Aid Reading with Dyslexia](http://www.sfcgeorge.co.uk/posts/2015/06/29/designing-to-aid-reading-with-dyslexia)
 * [BDA Dyslexia Style Guide'](http://www.bdadyslexia.org.uk/common/ckeditor/filemanager/userfiles/About_Us/policies/Dyslexia_Style_Guide.pdf)
 * [Good Fonts for Dyslexia (PDF download)](http://www.taln.upf.edu/system/files/biblio_files/assets2013.pdf)
+* [The W3C Gap Analysis: Cognitive and Learning Disabilities - Dyslexia](https://w3c.github.io/wcag/coga/gap-analysis.html#dyslexia)
+* [Typography and dyslexia](http://bigelowandholmes.typepad.com/bigelow-holmes/2014/11/typography-dyslexia.html)
 
 ## Organisations
 * [British Dyslexia Association](http://www.bdadyslexia.org.uk/)
