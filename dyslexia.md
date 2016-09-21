@@ -26,6 +26,7 @@ Source: [Home Office Digital: Design for people with dyslexia (PDF)](https://git
 * [Good Fonts for Dyslexia (PDF download)](http://www.taln.upf.edu/system/files/biblio_files/assets2013.pdf)
 * [The W3C Gap Analysis: Cognitive and Learning Disabilities - Dyslexia](https://w3c.github.io/wcag/coga/gap-analysis.html#dyslexia)
 * [Typography and dyslexia](http://bigelowandholmes.typepad.com/bigelow-holmes/2014/11/typography-dyslexia.html)
+* [About Dyslexia](http://www.dyslexia.com/about-dyslexia/)
 
 ## Organisations
 * [British Dyslexia Association](http://www.bdadyslexia.org.uk/)
