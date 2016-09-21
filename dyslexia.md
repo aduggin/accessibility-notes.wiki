@@ -1,11 +1,13 @@
-## Do
+
+## Designing for users with 
+### Do
 * use images and diagrams to support text
 * align text to the left and keep a consistent layout
 * consider producing materials in other formats (for example, audio and video)
 * keep content short, clear and simple
 * let users change the contrast between background and text
 
-## Don't
+### Don't
 * use large blocks of heavy text
 * underline words, use italics or write capitals
 * force users to remember things from previous pages - give reminders and prompts
@@ -18,3 +20,7 @@ Source: [Home Office Digital: Design for people with dyslexia (PDF)](https://git
 * [Designing to Aid Reading with Dyslexia](http://www.sfcgeorge.co.uk/posts/2015/06/29/designing-to-aid-reading-with-dyslexia)
 * [BDA Dyslexia Style Guide'](http://www.bdadyslexia.org.uk/common/ckeditor/filemanager/userfiles/About_Us/policies/Dyslexia_Style_Guide.pdf)
 * [Good Fonts for Dyslexia (PDF download)](http://www.taln.upf.edu/system/files/biblio_files/assets2013.pdf)
+
+## Organisations
+* [British Dyslexia Association](http://www.bdadyslexia.org.uk/)
+* [London Adult Dyslexia Support Group](http://www.londonadultdyslexia.org.uk/)
