@@ -27,3 +27,14 @@
 ### Motor
 
 * [[Physical or motor disabilities|motor-disabilities]]
+
+## Assistive Technologies
+* [[Overview: Input and output|]]
+* [[Browser customisation|]]
+* [[Screen Magnification|]]
+* [[Screen Readers|]]
+* [[Electronic Braille|]]
+* [[Keyboards|]]
+* [[Speech Recognition|]]
+* [[Eye tracking|]]
+* [[Literacy software|]]
