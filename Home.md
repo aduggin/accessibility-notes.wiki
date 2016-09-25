@@ -1,5 +1,5 @@
 * [[Accessibility Principles|accessibility-principles]]
-* [[GDS Standards|gds-standards]]
+* [[Principles and standards|principles-and-standards]]
 
 ## Best practice by role
 * [[Accessible Content|accessible-content]]
