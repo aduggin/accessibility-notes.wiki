@@ -41,5 +41,5 @@
 * [[Keyboards|]]
 
 ## Procurement
-* [[Procurement standards|procurement-standards]]
-* [[Procurement guidance|procurement-guidance]]
+* [[Procurement law and standards|procurement-standards]]
+* [[Procurement best practice|procurement-best-practice]]
