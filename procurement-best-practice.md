@@ -1,1 +1,2 @@
+* [[Key principles for accessible procurement|http://mandate376.standards.eu/planning-procurement/key-principles-accessible-procurement]]
 * [[BDF Disability-smart procurement|http://businessdisabilityforum.org.uk/networking-and-events/our-latest-events/disability-smart-procurement/]]
