@@ -3,7 +3,7 @@
 
 ## Standards
 * [EN 301 549 - Accessibility requirements suitable for public procurement of
-ICT products and services in Europe](http://www.etsi.org/deliver/etsi_en/301500_301599/301549/01.01.01_60/en_301549v010101p.pdf)
+ICT products and services in Europe (PDF)](http://www.etsi.org/deliver/etsi_en/301500_301599/301549/01.01.01_60/en_301549v010101p.pdf)
 
 ## Guidance
 * [[Australian Government: Accessibility for Web related ICT Procurements |https://www.dto.gov.au/files/Accessibility-for-Web-related-ICT-Procurement.pdf]]
