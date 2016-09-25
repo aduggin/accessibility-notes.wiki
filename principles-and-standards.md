@@ -2,7 +2,7 @@
 * [[Design Principles|https://www.gov.uk/design-principles]]
 * [[Digital Service Standard|https://www.gov.uk/service-manual/service-standard]]
 * [[Core principles of agile|https://www.gov.uk/service-manual/agile-delivery/core-principles-agile]]
-* [[Governance principles for agile service delivery|]]
+* [[Governance principles for agile service delivery|https://www.gov.uk/service-manual/agile-delivery/governance-principles-for-agile-service-delivery]]
 * [[Principles for deploying regularly|https://www.gov.uk/service-manual/technology/deploying-software-regularly]]
 * [[Open Data Principle|https://www.gov.uk/service-manual/technology/open-data.html]]
 * [[Supplier standard for digital and technology service providers|https://www.gov.uk/government/consultations/supplier-standard-for-digital-and-technology-service-providers/supplier-standard-for-digital-and-technology-service-providers]]
