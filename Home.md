@@ -5,8 +5,7 @@
 * [[Accessible Content|accessible-content]]
 * [[Accessible Design|accessible-design]]
 * [[Accessible Code|accessible-code]]
-* [[Accessibility Technical Testing|accessibility-technical-testing]]
-* [[Accessibility Usability Testing|accessibility-usability-testing]]
+* [[Accessibility Evaluation|accessibility-evaluation]]
 
 ## Best practice by impairment
 
