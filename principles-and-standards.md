@@ -12,3 +12,4 @@
 * [[Local Government Digital Service Standard|http://localgovdigital.info/localgov-digital-makers/outputs/local-government-digital-service-standard/]]
 * [[Australian DTO Digital Service Standard|https://www.dto.gov.au/standard/]]
 * [[Business Disability Forum Disability Standard|http://businessdisabilityforum.org.uk/disability-standard/]]
+* [[Key principles for accessible procurement|http://mandate376.standards.eu/planning-procurement/key-principles-accessible-procurement]]
