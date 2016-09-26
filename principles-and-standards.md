@@ -14,4 +14,4 @@
 * [[Australian DTO Digital Service Standard|https://www.dto.gov.au/standard/]]
 * [[Business Disability Forum Disability Standard|http://businessdisabilityforum.org.uk/disability-standard/]]
 * [[Business Disability Forum Accessible Technology Charter|http://technologytaskforce.org/accessible-technology-charter/]]
-* [[Key principles for accessible procurement|http://mandate376.standards.eu/planning-procurement/key-principles-accessible-procurement]]
+* [Mandate 376: Key principles for accessible procurement](http://mandate376.standards.eu/planning-procurement/key-principles-accessible-procurement)
