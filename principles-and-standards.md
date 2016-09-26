@@ -7,6 +7,7 @@
 * [[Open Data Principle|https://www.gov.uk/service-manual/technology/open-data.html]]
 * [[Supplier standard for digital and technology service providers|https://www.gov.uk/government/consultations/supplier-standard-for-digital-and-technology-service-providers/supplier-standard-for-digital-and-technology-service-providers]]
 * [[Crown Commercial Service technology service principles|https://www.gov.uk/guidance/how-were-using-our-technology-service-principles]]
+* [[Technology Code of Practice|https://www.gov.uk/government/publications/technology-code-of-practice/technology-code-of-practice]]
 
 ## Other
 * [[Local Government Digital Service Standard|http://localgovdigital.info/localgov-digital-makers/outputs/local-government-digital-service-standard/]]
