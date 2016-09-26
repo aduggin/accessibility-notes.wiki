@@ -1,7 +1,7 @@
 * Consider accessibility from the start
 * Keep things simple
 * Make it consistent and intuitive
-* Use plain English - clear, simple and easy to understand
+* Use plain English - clear, simple, succint and easy to understand
 * Break text into chunks - using headings, short paragraphs and links
 * Make text legible
 * Allow people to customise how it looks
