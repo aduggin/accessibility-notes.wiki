@@ -1,3 +1,10 @@
+* Images have alternative text (so if you can't see the image you can still read the text).
+* Text re-sizes according to user preference. 
+* Headings are correctly used (they're not just ordinary text made to look big and bold). 
+* Tables are used for laying out tabular information and have proper headings and summaries. 
+* Visual presentation is defined in 'stylesheets' and is not embedded in the pages.
+
+
 
 ## Related resources
 * [WAI: Tips on Developing for Web Accessibility](https://www.w3.org/WAI/gettingstarted/tips/developing.html)
