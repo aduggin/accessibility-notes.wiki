@@ -1,4 +1,4 @@
-## Principal Notes
+## Principle Notes
 
 ### 1. Consider accessibility from the start of service design 
 Only considering accessibility late in a services design and implementation is likely to result in many barriers that will exclude people with impairments from using your service. Fixing issues late in a project is always more difficult and costly. Identifying them early enables you to design a better solution and much cheaper to fix.
