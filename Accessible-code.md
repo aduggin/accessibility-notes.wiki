@@ -3,6 +3,8 @@
 * Headings are correctly used (they're not just ordinary text made to look big and bold). 
 * Tables are used for laying out tabular information and have proper headings and summaries. 
 * Visual presentation is defined in 'stylesheets' and is not embedded in the pages.
+* Most appropriate HTML elements are used for content and interactive elements
+* Information that is communicated visually is also provided in code (so can be announced by screen readers)
 
 
 
