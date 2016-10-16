@@ -11,7 +11,7 @@
 
 ### Vision
 
-* [[Colour blind|colour-blind]]
+* [[Colour blindness|colour-blindness]]
 * [[Low Vision|low-vision]]
 * [[Blind|blind]]
 
