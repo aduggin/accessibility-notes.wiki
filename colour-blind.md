@@ -15,9 +15,11 @@ Source: http://christopher.org/introducing-colorfuzz/
 
 ## Related Resources
 ### Information
+* [What It's Like To Be Color Blind (VIDEO)](https://www.youtube.com/watch?v=FKSOe5NK_qQ)
 * [Colour Accessibility](https://24ways.org/2012/colour-accessibility)
 * [A Pocket Guide to Colour Accessibility](https://gumroad.com/l/loura11y)
 * [Designing for Colour Blindness](https://medium.com/@sidgtl/designing-for-colour-blindness-b74a9d012ef2#.zgtmzqtip)
+* [Colour Blind Awareness](http://www.colourblindawareness.org/)
 
 ### Tools
 * [Colorfuzz](http://colorfuzz.com/) - simple accessibility color blindness testing site
