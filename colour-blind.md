@@ -15,6 +15,8 @@ Source: http://christopher.org/introducing-colorfuzz/
 
 ## Related Resources
 ### Information
+* [Colour Accessibility](https://24ways.org/2012/colour-accessibility)
+* [A Pocket Guide to Colour Accessibility](https://gumroad.com/l/loura11y)
 * [Designing for Colour Blindness](https://medium.com/@sidgtl/designing-for-colour-blindness-b74a9d012ef2#.zgtmzqtip)
 
 ### Tools
