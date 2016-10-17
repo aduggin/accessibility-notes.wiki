@@ -2,7 +2,6 @@
 
 ### JAWS
 * [WebAIM: Using JAWS to Evaluate Web Accessibility](http://webaim.org/articles/jaws/)
-* []()
 
 ### NVDA
 * [Deque: Accessibility Testing with the NVDA Screenreader (VIDEO)](http://www.deque.com/blog/accessibility-testing-nvda-screenreader/)
