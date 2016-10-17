@@ -1,4 +1,5 @@
 ## Resources
+* [WebAIM: Testing with Screen Readers](http://webaim.org/articles/screenreader_testing/)
 
 ### JAWS
 * [WebAIM: Using JAWS to Evaluate Web Accessibility](http://webaim.org/articles/jaws/)
