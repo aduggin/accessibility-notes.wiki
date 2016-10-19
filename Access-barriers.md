@@ -1,4 +1,4 @@
-## Content is not legible
+## Default content style is not legible
 * Small text
 * Illegible font
 * Low colour contrast
@@ -18,7 +18,7 @@
 * Long paragraphs
 * First usage of abbreviation is not expanded  
 
-## Information relies on colour  to be understood
+## Information relies on colour to be understood
 * Information communicated by colour alone
 * Instructions rely on colour
 
