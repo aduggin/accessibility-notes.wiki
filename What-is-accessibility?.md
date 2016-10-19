@@ -1,6 +1,6 @@
 Accessibility is about ensuring that people with impairments have equal access to services, systems and environments and that there are no barriers that prevent people from using them:
 
-## People that cannot see certain colours can still understand all information
+## People that can not distinguish colours can still understand all information
 - avoid instruction that rely on colour
 - don't communicate through colour alone
 
