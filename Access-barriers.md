@@ -40,9 +40,13 @@
 * horizontal scrolling occurs when interface is viewed on a small screen
 * content only available as PDF
 
-## Content that moves is present
-* animation causes distraction
-* flashing content can cause seizures
+## Flashing content is present and unavoidable
+* warning of flashing content is not provided before
+* no mechanism available to turn off flashing content
+
+## Continuous animated content is present
+* animation plays for more than a few second
+* no mechanism available to stop animaton
 
 ## Sufficient time not provided to complete action
 * unable to pause moving content (e.g carousel)
