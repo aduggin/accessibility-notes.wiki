@@ -1,10 +1,10 @@
 Accessibility is about ensuring that people with impairments have equal access to services, systems and environments and that there are no barriers that prevent people from using them:
 
-## People that can not distinguish colours can still understand all information
+## People that can not distinguish colours can understand all information
 - avoid instruction that rely on colour
 - don't communicate through colour alone
 
-## People that have low vision are still able to see content
+## People that have low vision are able to see content
 - default text size is not tiny
 - default colour contrast is good
 - appearance of content can be overridden (with browser and operating system settings) - and guidance is provided on how to do this is easy to find
@@ -13,11 +13,12 @@ Accessibility is about ensuring that people with impairments have equal access t
 - interface controls are found in a consistent location to they can be easily found
 - where possible controls are located close together to reduce the need for horizontal scrolling
 
-## People that use a screenreader and/or braille device can access online content
+## People that use a screenreader and/or braille device can access all online content and functionality
 - when content is read out it is read out in the correct order
 - all content that is communicated visually has a text alternative (images, infographics and video)
 - HTML is used appropriately and follows best practice so that tables and forms can be understood and used
 - headings are provided and marked up correctly so that provide information about the content is available and can be used for navigation and to provide an overview of the content on a page
+- everything that works with a mouse also works with the keyboard
 
 ## People that cannot hear can get audio content through another sense such as sight or touch
 - online video needs captions and text transcript
