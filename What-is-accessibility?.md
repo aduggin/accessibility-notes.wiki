@@ -9,7 +9,7 @@ Accessibility is about ensuring that people with impairments have equal access t
 - default colour contrast is good
 - appearance of content can be overridden (with browser and operating system settings) - and guidance is provided on how to do this is easy to find
 
-## People that use zoom functionality so can only see part of the screen are able to use the interface
+## People that use screen magnifiers and can only see part of the screen are able to use the interface
 - interface controls are found in a consistent location to they can be easily found
 - where possible controls are located close together to reduce the need for horizontal scrolling
 
