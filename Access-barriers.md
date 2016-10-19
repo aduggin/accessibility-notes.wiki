@@ -59,7 +59,9 @@
 * aria used incorrectly
 * instruction rely on position (right/left)
 * table markup used for layout
-* form labels, hints and error message not associated with a
+* form labels, hints and error message not associated with relevant form field
+* audio/video auto plays
+* access keys implemented with conflict with screen reader shortcuts
 
 ## Information communicated by audio only
 * video with audio does not have captions
