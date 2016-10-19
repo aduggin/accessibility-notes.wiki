@@ -26,11 +26,20 @@
 * px used for font sizing
 * !important used in CSS for colours and sizes
 * image with text have non-transparent background
+* text published as PDF rather than HTML
 
 ## Interface is hard/impossible to use
 * small hit area
 * interactive element does not work with keyboard 
 * keyboard trap 
+
+## User is forced to scroll horizontally
+* horizontal scrolling occurs when user increases font size 
+* horizontal scrolling occurs when interface is viewed on a small screen
+
+## Moving content
+* animations are very distracting
+* flashing content can cause seizures
 
 ## Sufficient time not provided to complete action
 * unable to pause moving content (e.g carousel)
@@ -40,12 +49,17 @@
 * Content not in a logical order
 * Appropriate text alternative not provided for content communicated visually - images, infographics, video
 * Non-semantic markup
-* Invalid markup
+## Moving content
+* animations are very distracting
+* flashing content can cause seizures
 * Illogical heading hierarchy
+* Invalid markup
 * Frame with no label
 * application="role" used and keyboard access not implemented
 * aria used incorrectly
 * instruction rely on position (right/left)
+* table markup used for layout
+* form labels, hints and error message not associated with a
 
 ## Information communicated by audio only
 * video with audio does not have captions
@@ -62,5 +76,4 @@
 ## Service requires uses of telephone
 * Form has phone field that is mandatory
 * User not able to specify preferred communication channel
-* Only telephone available - no text alternative such as email, web chat, 
-
+* Only telephone available - no text alternative such as email, web chat, or SMS
