@@ -68,6 +68,8 @@ For example, people that are dyslexic (10% of population) and people on the auti
 - such as email, SMS, web chat and paper
 
 ## People that are susceptible to seizures are not exposed to flashing content
+- don't autoplay any flashing content
+- provide warnings for any flashing content
 
 ## People that use a wheelchair are able to access service building
 - ensure there are routes that do not have steps
