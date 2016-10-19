@@ -4,7 +4,7 @@
 Only considering accessibility late in a services design and implementation is likely to result in many barriers that will exclude people with impairments from using your service. Fixing issues late in a project is always more difficult and costly. Identifying them early enables you to design a better solution for everyone and is cheaper and more efficient to deliver.
 
 ### 2. Aim for simplicity and consistency
-Complex interfaces are harder to implement (and therefore more expensive) and also exclude many users that have low digital skills, cognitive impairments and those using assistive technologies such as screen readers and speech recognition software
+Complex interfaces are harder to implement (and therefore more expensive) and also exclude many users that have low digital skills, cognitive impairments and those using assistive technologies such as screen readers and speech recognition software. Consistent interfaces help people to learn, use and understand them.
 
 Make your service look consistent with the rest of GOV.UK by following the [GOV.UK Elements](https://www.gov.uk/service-manual/user-centred-design/resources/elements/index.html), the government design style guide
 
