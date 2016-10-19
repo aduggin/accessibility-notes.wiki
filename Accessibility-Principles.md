@@ -14,7 +14,7 @@ This will benefit users with cognitive impairments such as the 10% of the popula
 Follow the [GOV.UK content guidance](https://www.gov.uk/guidance/content-design)
 
 ### 4. Accommodate a range of needs by providing choice and flexibility
-Provide multiple ways for people to to get content and provide information.
+Provide multiple ways for people to get content and for them to provide information.
 
 ### 5. Provide equal access irrespective of human capability
 Ensure that disabled people can perceive, understand, navigate and interact with content equally without barriers 
