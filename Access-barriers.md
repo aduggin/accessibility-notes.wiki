@@ -1,7 +1,3 @@
-## Incompatible with colour deficiency
-* Information communicated by colour alone
-* Instructions that rely on colour
-
 ## Content is not legible
 * Small text
 * Illegible font
@@ -21,6 +17,10 @@
 * Long sentences
 * Long paragraphs
 * First usage of abbreviation is not expanded  
+
+## Information relies on colour  to be understood
+* Information communicated by colour alone
+* Instructions rely on colour
 
 ## Appearance of online content cannot cannot be overridden
 * px used for font sizing
