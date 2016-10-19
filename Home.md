@@ -17,7 +17,7 @@
 
 ### Hearing
 
-* [[Deaf or hard of hearing|deaf]]
+* [[Deaf or hard of hearing|Deaf-or-hard-of-hearing]]
 
 ### Cognitive
 
