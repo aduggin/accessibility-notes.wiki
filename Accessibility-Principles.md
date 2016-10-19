@@ -13,15 +13,20 @@ This will benefit users with cognitive impairments such as the 10% of the popula
 
 Follow the [GOV.UK content guidance](https://www.gov.uk/guidance/content-design)
 
+### 4. Accommodate a range of needs by providing choice and flexibility
+Provide multiple ways for people to to get content and provide information.
 
-### 4. Ensure the online parts of your service Aim meet level AA of the Web Content Accessibility Guidelines (WCAG 2.0)
-By following and complying with [WCAG](https://www.w3.org/TR/WCAG20/), a set of inclusive design best practices, the online parts of a  service is likely to work for much larger audience, including people with vision, hearing, cognitive and physical impairments. The WCAG are an international standard that has been created by accessibility experts with input from people with disabilities.
-
-### 5. Test the online parts of your service for compatibility with the most common assistive technologies
-The only way that you can be confident that a service is compatible with assistive technologies is to test them and to fix any issues that are in your control
+### 5. Provide equal access irrespective of human capability
+Ensure that disabled people can perceive, understand, navigate and interact with content equally without barriers 
 
 ### 6. Include people with impairments in the user research, design and testing of your service
 A service that works for people with impairments will result in a more usable, flexible and accommodating service for everyone. You have limited time and resources for usability testing. You are much more likely to find usability issues by testing with people that are more likely to struggle with your service than by testing with users with a limited range of capability.
+
+### 7. Ensure the online parts of your service Aim meet level AA of the Web Content Accessibility Guidelines (WCAG 2.0)
+By following and complying with [WCAG](https://www.w3.org/TR/WCAG20/), a set of inclusive design best practices, the online parts of a  service is likely to work for much larger audience, including people with vision, hearing, cognitive and physical impairments. The WCAG are an international standard that has been created by accessibility experts with input from people with disabilities.
+
+### 8. Test the online parts of your service for compatibility with the most common assistive technologies
+The only way that you can be confident that a service is compatible with assistive technologies is to test them and to fix any issues that are in your control
 
 ## Checklist Notes
 * Consider accessibility from the start
