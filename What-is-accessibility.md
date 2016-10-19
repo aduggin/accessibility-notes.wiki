@@ -5,7 +5,7 @@ Accessibility is about ensuring that people with impairments have equal access t
 - don't communicate through colour alone
 
 ## People that have low vision are able to see content
-- default text size is too small
+- default text size is not too small
 - default colour contrast is good
 - the appearance of online content can be overridden (with browser and operating system settings) - and guidance is provided on how to do this is easy to find
 
