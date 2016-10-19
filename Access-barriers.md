@@ -25,6 +25,8 @@
 ## Appearance of online content cannot cannot be overridden
 * px used for font sizing
 * !important used in CSS for colours and sizes
+* font size cannot be increased in browser
+* when font size is increased content become obscured
 * image with text have non-transparent background
 * text published as PDF rather than HTML
 
@@ -62,6 +64,8 @@
 * form labels, hints and error message not associated with relevant form field
 * audio/video auto plays
 * access keys implemented with conflict with screen reader shortcuts
+* Language of page not specificed
+* Language of content that is different to page is not specified
 
 ## Information communicated by audio only
 * video with audio does not have captions
