@@ -13,9 +13,9 @@ Accessibility is about ensuring that people with impairments have equal access t
 - interface controls are found in a consistent location to they can be easily found
 - where possible controls are located close together to reduce the need for horizontal scrolling
 
-## People that cannot see and use a screen reader can still get content and work the interface
+## People that use a screenreader and/or braille device can access online content
 - when content is read out it is read out in the correct order
-- all content that is communicated visually has a text alternative
+- all content that is communicated visually has a text alternative (images, infographics and video)
 - HTML is used appropriately and follows best practice so that tables and forms can be understood and used
 - headings are provided and marked up correctly so that provide information about the content is available and can be used for navigation and to provide an overview of the content on a page
 
