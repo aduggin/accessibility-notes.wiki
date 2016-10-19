@@ -22,7 +22,7 @@ This also helps people experiencing a situational impairment such as bright sunl
 - headings are provided and marked up correctly so that provide information about the content is available and can be used for navigation and to provide an overview of the content on a page
 - everything that works with a mouse also works with the keyboard
 
-## People that have to use a keyboard can do everything that can be done with a mouse
+## People that use a keyboard (rather than a mouse) can do everything that can be done with a mouse
 - make sure that there is visible focus
 - make sure the appropriate HTML elements have bee used so that all links and buttons work with the keyboard
 - make sure that any more complex interactions work with a keyboard - drag and drop, sliders etc
