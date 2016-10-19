@@ -1,5 +1,6 @@
+* [[What is accessibility?|what-is-accessibility]]
 * [[Accessibility Principles|accessibility-principles]]
-* [[Principles and standards|principles-and-standards]]
+* [[Example of principles and standards|principles-and-standards]]
 
 ## Best practice by aspect
 * [[Accessible Content|accessible-content]]
