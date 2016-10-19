@@ -45,6 +45,7 @@
 * Frame with no label
 * application="role" used and keyboard access not implemented
 * aria used incorrectly
+* instruction rely on position (right/left)
 
 ## Information communicated by audio only
 * video with audio does not have captions
