@@ -6,8 +6,11 @@ Only considering accessibility late in a services design and implementation is l
 ### 2. Aim for simplicity and consistency
 Complex interfaces are harder to implement (and therefore more expensive) and also exclude many users that have low digital skills, cognitive impairments and those using assistive technologies such as screen readers and speech recognition software
 
+Make your service look consistent with the rest of GOV.UK by following the [GOV.UK Elements](https://www.gov.uk/service-manual/user-centred-design/resources/elements/index.html), the government design style guide
+
 ### 3. Ensure content is clear, succinct and easy to understand
 This will benefit users with cognitive impairments such as the 10% of the population that has dyslexia. It also benefits user that have English as a second language or the 7 million adults in the UK with a reading age less than 11 years old.
+
 Follow the [GOV.UK content guidance](https://www.gov.uk/guidance/content-design)
 
 
