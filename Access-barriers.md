@@ -60,6 +60,6 @@
 
 ## Service requires uses of telephone
 * Form has phone field that is mandatory
-* User not able to specify preffered communication channel
+* User not able to specify preferred communication channel
 * Only telephone available - no text alternative such as email, web chat, 
 
