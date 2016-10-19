@@ -25,7 +25,7 @@ Accessibility is about ensuring that people with impairments have equal access t
 - audio alerts also need a visual or haptic alert
 
 ## People that cannot hear are able to provide information in a way that doesn't require them to hear
-- don't just provide telephony, provide a text alternative such as email, SMA or paper
+- don't just provide telephony, provide a text alternative such as email, SMS or paper
 
 ## People that have English as a second language are able to get content in there first language and 
 - provide as content as HTML rather than other formats (such as PDF) so it can be translated using services such as Google Translate
