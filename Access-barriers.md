@@ -38,9 +38,10 @@
 ## User is forced to scroll horizontally
 * horizontal scrolling occurs when user increases font size 
 * horizontal scrolling occurs when interface is viewed on a small screen
+* content only available as PDF
 
-## Moving content
-* animations are very distracting
+## Content that moves is present
+* animation causes distraction
 * flashing content can cause seizures
 
 ## Sufficient time not provided to complete action
@@ -66,18 +67,18 @@
 * access keys implemented with conflict with screen reader shortcuts
 * Language of page not specificed
 * Language of content that is different to page is not specified
+* PDF with image of text
+* PDF with text that has not been tagged
 
 ## Information communicated by audio only
 * video with audio does not have captions
 * audio does not have a text transcript
 * audio alert does is not combined with visual or haptic feedback
 
-## Inaccessible format used
-* PDF with image of text
-* PDF with text that has not been tagged
-
-## Alternative formats not available
-* User unable to get required format - large print, braille, audio CD, BSL, Easy Read
+## Alternative formats not available in a timely manner (large print, braille, audio CD, BSL, Easy Read)
+* Not obvious to user that alternative formats are available
+* Alternative format takes a long time to get
+* Alternative format not available
 
 ## Service requires uses of telephone
 * Form has phone field that is mandatory
