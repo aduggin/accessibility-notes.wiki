@@ -1,4 +1,5 @@
 * [[What is accessibility?|what-is-accessibility]]
+* [[Access barriers|access-barriers]]
 * [[Accessibility Principles|accessibility-principles]]
 * [[Example of principles and standards|principles-and-standards]]
 
