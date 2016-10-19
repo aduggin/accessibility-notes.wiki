@@ -9,13 +9,13 @@ Complex interfaces are harder to implement (and therefore more expensive) and al
 ### 3. Ensure content is clear, succinct and easy to understand
 This will benefit users with cognitive impairments such as the 10% of the population that has dyslexia. It also benefits user that have English as a second language or the 7 million adults in the UK with a reading age less than 11 years old.
 
-### 4. Aim to reach a minimum of level AA of the Web Content Accessibility Guidlines (level 2)
+### 4. Ensure the online parts of your service Aim meet level AA of the Web Content Accessibility Guidelines
 By following and complying with WCAG 2.0 AA, a set of inclusive design best practices, a service is likely to work for much larger audience, including people with vision, hearing, cognitive and physical impairments. The WCAG are an international standard that has been created by accessibility experts with input from people with disabilities.
 
-### 5. Test your service for compatibility with the most common assistive technologies
+### 5. Test the online parts of your service for compatibility with the most common assistive technologies
 The only way that you can be confident that a service is compatible with assistive technologies is to test them and to fix any issues that are in your control
 
-### 6. Include people with impairments in the user research, design, and usability testing
+### 6. Include people with impairments in the user research, design and testing of your service
 A service that works for people with impairments will result in a more usable, flexible and accommodating service for everyone. You have limited time and resources for usability testing. You are much more likely to find usability issues by testing with people that are more likely to struggle with your service than by testing with users with a limited range of capability.
 
 ## Checklist Notes
