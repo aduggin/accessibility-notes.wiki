@@ -1,4 +1,6 @@
 * [[What is accessibility?|what-is-accessibility]]
+* [[Technical Accessibility - wcag|technical-accessibility]]
+* [[Usable Accessibility - user research|usable-accessibility]]
 * [[Access barriers|access-barriers]]
 * [[Accessibility Principles|accessibility-principles]]
 * [[Example of principles and standards|principles-and-standards]]
