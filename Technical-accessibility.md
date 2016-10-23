@@ -1,5 +1,5 @@
-## Books
-* [Just Ask: Integrating Accessibility Throughout Design](http://uiaccess.com/accessucd/contents.html)
+* [IBM Web Accessibility Checklist 5.2](http://www-03.ibm.com/able/guidelines/web/ibm508wcag.html)
 
-## Blogs
-* [User testing accessibility](https://gds.blog.gov.uk/2012/01/20/user-testing-accessibility/)
+## JSON
+* [The WCAG Standard in a JSON format](https://github.com/karlgroves/wcag-as-json/blob/master/wcag.json)
+* [W3C WAI quickref repository](https://github.com/w3c/wai-wcag-quickref/blob/gh-pages/_data/wcag2.json)
