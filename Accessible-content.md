@@ -4,3 +4,4 @@
 
 ## Related Resources
 * [WAI: Tips on Writing for Web Accessibility](https://www.w3.org/WAI/gettingstarted/tips/writing.html)
+* [Design to Read: Guidelines for People Who Do Not Read Easily](http://uxpamagazine.org/people_who_do_not_read_easily/)
