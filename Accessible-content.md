@@ -6,3 +6,6 @@
 * [WAI: Tips on Writing for Web Accessibility](https://www.w3.org/WAI/gettingstarted/tips/writing.html)
 * [Design to Read: Guidelines for People Who Do Not Read Easily](http://uxpamagazine.org/people_who_do_not_read_easily/) - article
 * [Design to Read: Designing for people who do not read easily](http://designtoread.com/) - website
+* [plainlanguage.gov](http://www.plainlanguage.gov/)
+* [Writing election information that everyone can read](http://civicdesign.org/writing-election-information-that-everyone-can-read/)
+** [The Impact of Literacy on Usable and Accessible Electronic Voting](https://www.researchgate.net/publication/279447226_The_Impact_of_Literacy_on_Usable_and_Accessible_Electronic_Voting)
