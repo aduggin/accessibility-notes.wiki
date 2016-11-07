@@ -10,3 +10,5 @@
 * [Writing election information that everyone can read](http://civicdesign.org/writing-election-information-that-everyone-can-read/)
 ** [The Impact of Literacy on Usable and Accessible Electronic Voting](https://www.researchgate.net/publication/279447226_The_Impact_of_Literacy_on_Usable_and_Accessible_Electronic_Voting)
 * [Plain language checklist](http://centerforplainlanguage.org/5-steps-to-plain-language/)
+* [Plain English Campaign: Free guides](http://www.plainenglish.co.uk/free-guides.html)
+** [How to write in plain English](http://www.plainenglish.co.uk/files/howto.pdf)
