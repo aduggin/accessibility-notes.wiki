@@ -12,3 +12,7 @@
 * [Plain language checklist](http://centerforplainlanguage.org/5-steps-to-plain-language/)
 * [Plain English Campaign: Free guides](http://www.plainenglish.co.uk/free-guides.html)
     * [How to write in plain English](http://www.plainenglish.co.uk/files/howto.pdf)
+
+## Tools
+* [Simple Writer](http://xkcd.com/simplewriter/)
+* [Hemingway App](http://www.hemingwayapp.com/)
