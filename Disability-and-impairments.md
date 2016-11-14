@@ -7,7 +7,7 @@ Cognitive impairment is when a person has trouble remembering, learning new thin
 https://www.cdc.gov/aging/pdf/cognitive_impairment/cogimp_poilicy_final.pdf
 
 Terms:
-diversity, impairment, condition, disorder, disability
+diversity, impairment, condition, disorder, disability, protected characteristics, access need
 
 
 ## Resources
