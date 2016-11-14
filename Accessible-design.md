@@ -1,8 +1,15 @@
+## Notes
+
+### Visual design
 * Design page text with sufficient contrast - colour contrast between foreground and background is sufficiently strong (text and form borders). 
 * Text is never aligned justified
-* Text should be able to dynamically resize without requiring the user to scroll horizontally
 * Line spacing between lines of text should be at least a space-and-a-half depending on text size
 * Spaces between paragraphs should be at least 1.5x larger than line height
+
+### Interaction design
+* Text should be able to dynamically resize without requiring the user to scroll horizontally
+* Consistency...
+
 
 ## Related Resources
 * [WAI: Tips on Designing for Web Accessibility](https://www.w3.org/WAI/gettingstarted/tips/designing.html)
