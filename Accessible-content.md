@@ -1,6 +1,6 @@
 ## Notes
 
-### Ensure content that is easy to read
+### Provide content that is easy to read
 1. Develop the information from bite, to snack, to meal.
 2. Show the structure with an informative title, headings, and links.
 3. Break up the information with short sections, lists, paragraphs, and sentences.
