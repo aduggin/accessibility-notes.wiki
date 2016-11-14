@@ -22,7 +22,7 @@
 * Information communicated by colour alone
 * Instructions rely on colour
 
-## Appearance of online content cannot cannot be overridden
+## Appearance of online content cannot cannot be changed
 * px used for font sizing
 * !important used in CSS for colours and sizes
 * font size cannot be increased in browser
