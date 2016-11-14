@@ -14,7 +14,7 @@ http://uxpamagazine.org/people_who_do_not_read_easily/
 * Links make sense by themselves (e.g. no instances of links that just say "Click here" or "More..."). 
 
 ## Content in accessible formats
-* Keep tables simple
+* Keep tables simple. Complex table will not be understood by many people.
 * Ensure forms are easy to understand and provide the information that people need to complete them
 * Ensure error message help people correct mistakes and successfully submit information
 
