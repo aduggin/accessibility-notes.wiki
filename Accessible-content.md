@@ -1,9 +1,13 @@
 ## Notes
 
-### Content that is easy to understand
-insert
+### Content that is easy to read
+1 Develop the information from bite, to snack, to meal.
+2 Show the structure with an informative title, headings, and links.
+3 Break up the information with short sections, lists, paragraphs, and sentences.
+4 Write in plain language, with common words and active verbs.
+5 Design for visual clarity.
 
-## Content that follows WCAG guidance
+## Content that follows WCAG guidelines
 * Images have alternative text (so if you can't see the image you can still read the text). 
 * Links make sense by themselves (e.g. no instances of links that just say "Click here" or "More..."). 
 
