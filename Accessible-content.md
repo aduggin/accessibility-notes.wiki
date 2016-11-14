@@ -1,3 +1,9 @@
+## Notes
+
+### Content that is easy to understand
+insert
+
+## Content that follows WCAG guidance
 * Images have alternative text (so if you can't see the image you can still read the text). 
 * Links make sense by themselves (e.g. no instances of links that just say "Click here" or "More..."). 
 
