@@ -1,6 +1,6 @@
 ## Notes
 
-### Content that is easy to read
+### Ensure content that is easy to read
 1. Develop the information from bite, to snack, to meal.
 2. Show the structure with an informative title, headings, and links.
 3. Break up the information with short sections, lists, paragraphs, and sentences.
@@ -9,16 +9,16 @@
 
 http://uxpamagazine.org/people_who_do_not_read_easily/
 
-## Content that follows WCAG guidelines
+## Follows WCAG guidelines for content
 * Images have alternative text (so if you can't see the image you can still read the text). 
 * Links make sense by themselves (e.g. no instances of links that just say "Click here" or "More..."). 
 
-## Content in accessible formats
+## Follow content best practice
 * Keep tables simple. Complex table will not be understood by many people.
 * Ensure forms are easy to understand and provide the information that people need to complete them
 * Ensure error message help people correct mistakes and successfully submit information
 
-## Content in accessible formats
+## Provide content in accessible formats
 * Pick the most appropriate format. HTML is more accessible than PDF
 * Ensure alternative formats are available as not everyone has access to the internet (25% of disable people have never used the internet). Make sure there is a process in place that enable people to get content in large print, audio, braille, easy read and BSL.
 
