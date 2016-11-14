@@ -7,10 +7,20 @@
 4. Write in plain language, with common words and active verbs.
 5. Design for visual clarity.
 
+http://uxpamagazine.org/people_who_do_not_read_easily/
+
 ## Content that follows WCAG guidelines
 * Images have alternative text (so if you can't see the image you can still read the text). 
 * Links make sense by themselves (e.g. no instances of links that just say "Click here" or "More..."). 
 
+## Content in accessible formats
+* Keep tables simple
+* Ensure forms are easy to understand and provide the information that people need to complete them
+* Ensure error message help people correct mistakes and successfully submit information
+
+## Content in accessible formats
+* Pick the most appropriate format. HTML is more accessible than PDF
+* Ensure alternative formats are available as not everyone has access to the internet (25% of disable people have never used the internet). Make sure there is a process in place that enable people to get content in large print, audio, braille, easy read and BSL.
 
 ## Related Resources
 * [WAI: Tips on Writing for Web Accessibility](https://www.w3.org/WAI/gettingstarted/tips/writing.html)
